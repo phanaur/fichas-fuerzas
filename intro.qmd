@@ -1,0 +1,60 @@
+# Lista de animaciones {.unnumbered}
+
+## Visualización de cómo se suman y restan fuerzas
+
+<iframe src="https://phet.colorado.edu/sims/html/forces-and-motion-basics/latest/forces-and-motion-basics_en.html"
+        width="800"
+        height="600"
+        allowfullscreen>
+</iframe>
+
+## Visualización del comportamiento de un muelle
+
+<iframe src="https://phet.colorado.edu/sims/html/masses-and-springs/latest/masses-and-springs_en.html"
+        width="800"
+        height="600"
+        allowfullscreen>
+</iframe>
+
+## Velocidad y aceleración
+
+<iframe src="https://phet.colorado.edu/sims/cheerpj/moving-man/latest/moving-man.html?simulation=moving-man"
+        width="800"
+        height="600"
+        allowfullscreen>
+</iframe>
+
+## Fuerza de rozamiento
+
+<iframe src="https://phet.colorado.edu/sims/cheerpj/forces-1d/latest/forces-1d.html?simulation=forces-1d"
+        width="800"
+        height="600"
+        allowfullscreen>
+</iframe>
+
+## Fuerza eléctrica con globos
+
+<iframe src="https://phet.colorado.edu/sims/html/balloons-and-static-electricity/latest/balloons-and-static-electricity_en.html"
+        width="800"
+        height="600"
+        allowfullscreen>
+</iframe>
+
+## Fuerza gravitatoria con bolas
+
+<iframe src="https://phet.colorado.edu/sims/html/gravity-force-lab-basics/latest/gravity-force-lab-basics_en.html"
+        width="800"
+        height="600"
+        allowfullscreen>
+</iframe>
+
+## Experimento de Faraday
+
+<iframe src="https://phet.colorado.edu/sims/cheerpj/faraday/latest/faraday.html?simulation=faraday"
+        width="800"
+        height="600"
+        allowfullscreen>
+</iframe>
+
+
+

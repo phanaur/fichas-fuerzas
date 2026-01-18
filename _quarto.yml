@@ -1,0 +1,41 @@
+project:
+  type: book
+
+book:
+  title: "Fuerzas: Fichas"
+  author: "David Domínguez Román"
+  date: "4/1/2024"
+  chapters:
+    - index.qmd
+    - intro.qmd
+    - ficha1.qmd
+    - ficha1-2.qmd
+    - ficha2.qmd
+    - ficha3.qmd
+    - ficha4.qmd
+    - ficha5.qmd
+    - sitaprs1.qmd
+    - sitaprs2.qmd
+    - extra1.qmd
+    - extra1-2.qmd
+    - extra2.qmd
+    - extra3.qmd
+    - extra4.qmd
+
+bibliography: references.bib
+
+format:
+  html:
+    theme: cosmo
+    lang: es
+    mainfont: "Arial"
+    link-external-icon: true
+    link-external-newwindow: true
+    fontsize: "12"
+    monofont: "JetBrains Mono"
+    lightbox: true
+    execute:
+      enable: true
+      echo: false
+
+

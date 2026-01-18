@@ -1,0 +1,188 @@
+---
+title: "Fuerzas: tipos de fuerzas y tipos de cuerpos"
+---
+
+Nombre:\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
++-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| Si quieres ver estas hojas y todas las animaciones utilizadas en clase, entra en [davidominguezroman.github.io](https://davidominguezroman.github.io/fichas-fuerzas/) |
++-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+Una **fuerza** es toda causa que pueda deformar un objeto o modificar su estado de reposo o movimiento. La unidad de fuerza en el Sistema Internacional es el Newton (N).
+
+Los **efectos** de una fuerza son:
+
+-   Poder **mover un cuerpo** que estaba parado.
+-   Poder **parar un cuerpo** que se estaba moviendo.
+-   Poder **modificar la velocidad** de un objeto.
+-   Poder producir **deformaciones**.
+
+Las fuerzas pueden actuar de distintas **formas**:
+
+-   **Por contacto**: por ejemplo, al empujar una silla o golpear un balón.
+
+-   **A distancia**: no es necesario que haya un contacto físico entre los cuerpos.
+
+    -   Gravitatoria.
+
+    -   Magnética.
+
+    -   Eléctrica.
+
+A la hora de **representar** las fuerzas, tenemos que entender que una fuerza no es solo un número: es un **vector**. Un vector es lo que se denomina **un segmento orientado**, que se representa con una flecha. Está **determinado** por:
+
+-   **El módulo**: el módulo es el valor numérico, es decir, **lo que mide de largo**.
+
+-   **La dirección**: es la **la línea imaginaria sobre la que se dibuja**. Me indica **la inclinación** del vector.
+
+-   **El sentido**: se indica con **la punta de la flecha**.
+
+-   **Punto de aplicación**: es el **comienzo** del vector.
+
+![](pictures/fuerzaResultante.svg){fig-align="center"}
+
+Cuando tenemos varias fuerzas, podremos calcular la **fuerza resultante**. Esta fuerza la obtendremos sumando y restando fuerzas **que tengan la misma dirección**. Es posible calcular la fuerza resultante cuando tienen direcciones diferentes, pero es algo que haréis en cursos posteriores.
+
+En el caso de la figura anterior, hay **tres fuerzas en una misma dirección**: dos fuerzas de 30N y una, **en sentido contrario**, de 80N. Si tomamos como positivo todo lo que va a la derecha y negativo lo que va a la izquierda, la fuerza resultante es 
+$$
+  F_{resultante} = 80 - 30 - 30 = 20 \text{N}.
+$$
+
+Esa fuerza resultante tendrá un módulo de 20N, dirección horizontal y sentido derecha.
+
+<br>
+
+------------------------------------------------------------------------
+
+------------------------------------------------------------------------
+
+**1.-** Una \_\_\_\_\_\_ es todo aquello que puede \_\_\_\_\_\_\_\_\_ un objeto y/o \_\_\_\_\_\_\_\_ su estado de reposo o movimiento. Puede \_\_\_\_\_\_\_ un objeto parado, \_\_\_\_\_\_ un objeto en \_\_\_\_\_\_\_, modificar su \_\_\_\_\_\_\_\_ o producir \_\_\_\_\_\_\_\_\_\_.
+
+|           |          |               |
+|:---------:|:--------:|:-------------:|
+|   parar   | deformar | deformaciones |
+|   mover   |  fuerza  |   modificar   |
+| velocidad |          |               |
+
+<br>
+
+**2.-** Indica si las siguientes fuerzas actúan **por contacto** o **a distancia**:
+
+-   Alexia Putellas lanza un penalti:
+
+-   Fernando Alonso acelera al comienzo de la carrera:
+
+-   Un imán en la nevera:
+
+-   Un electrón gira alrededor de un núcleo atómico:
+
+-   La Luna orbita la Tierra:
+
+-   Un imán atrae una barra de hierro:
+
+-   Un barco se detiene:
+
+-   Un avión ha despegado y coge velocidad:
+
+-   Un avión asciende:
+
+-   Al frotar una regla contra lana, esta atrae trocitos de papel:
+
+<br>
+
+**3.-** Cita **tres acciones** de la vida cotidiana en la que se produzca:
+
+-   Una deformación de un cuerpo:
+
+    <br>
+
+-   El movimiento de un cuerpo que estaba en reposo:
+
+    <br>
+
+-   El cambio de movimiento de un cuerpo (acelerar, desacelerar o cambiar la dirección):
+
+    <br>
+
+**4.-** ¿ De qué **forma** actúa la fuerza de atracción entre un protón y un electrón?
+
+<br>
+
+------------------------------------------------------------------------
+
+------------------------------------------------------------------------
+
+Los **cuerpos** pueden **clasificarse** en:
+
++------------------------------------------------------------------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------+
+| -   **Rígidos**: **no se deforman** ante la acción de una fuerza. Por ejemplo: la pata de una silla.                                                 | ![](./pictures/D_NQ_NP_770113-MLA46490092791_062021-W.webp){width="28%"}        |
++------------------------------------------------------------------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------+
+| -   **Plásticos**: **se deforman** bajo la acción de una fuerza, pero **no vuelven a su estado natural** cuando deja de actuar. Por ejemplo, el pan. | ![](./pictures/Little_girl_holding_plasticine._(49810941302).webp){width="138"} |
++------------------------------------------------------------------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------+
+| -   **Elásticos**: son **capaces de recuperar su forma inicial** cuando una fuerza los ha deformado. Por ejemplo: una goma elástica.                 | ![](./pictures/goma-el-stica_PDT01256.webp){width="124"}                        |
++------------------------------------------------------------------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------+
+
+------------------------------------------------------------------------
+
+------------------------------------------------------------------------
+
+**5.-** **Clasifica** los siguientes objetos en rígidos, plásticos o elásticos:
+
+-   Una bola de billar:
+
+-   Una goma de borrar:
+
+-   Plastilina:
+
+-   Un muelle:
+
+-   Una esponja:
+
+-   Un vaso:
+
+-   El barro:
+
+<br>
+
+**6.-** En la industria pueden llegar a usarse muelles tan fuertes que ni 100 elefantes pueden llegar a moverlos. Entonces.... ¿Son rígidos? **Justifica tu respuesta**. Di si son rígidos, plásticos o elásticos y por qué.
+
+<br>
+
+**7.-** Una goma de borrar, si se aprieta con las manos recupera su forma, pero si se ejerce mucha fuerza queda deformada para siempre. ¿Por qué crees que pasa esto?
+
+<br>
+<br>
+<br>
+<br>
+<br>
+
+**7.-** La Luna describe un movimiento alrededor de la Tierra que **es casi circular**. ¿Podemos afirmar que sobre ella **están actuando fuerzas**? Justifica tu respuesta.
+
+<br>
+<br>
+<br>
+<br>
+
+**8.-** Sobre una mesa se aplican **dos fuerzas horizontales**, de $20$ N y $40$ N. **Representa** las fuerzas y **calcula la fuerza resultante** en cada caso:
+
+a\) Ambas se aplican hacia la derecha.
+
+<br>
+<br>
+<br>
+<br>
+
+b\) La de $20$ N se aplica hacia **la derecha** y la de $40$ N hacia **la izquierda**.
+
+<br>
+<br>
+<br>
+<br>
+
+**9.-** Cuando sujetas un libro **has de aplicar una fuerza**. Sin embargo, **no cambia su estado de movimiento ni se deforma**. ¿Qué crees que está pasando? **Haz un dibujo**
+
+<br>
+<br>
+<br>
+<br>
+
+
